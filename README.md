@@ -1,5 +1,10 @@
-A hybrid deep learning and machine learning model built using ResNet50 and InceptionV3.
+Excited to share my latest project: a hybrid deep learning and machine learning model built using ResNet50 and InceptionV3 on the “Animal Image Dataset (90 Different Animals)” from Kaggle (5,400 images across 90 classes).
 
-In this work, I combined pretrained CNN feature extractors with a machine learning classifier to improve performance on image classification. The pipeline includes feature extraction, feature fusion, standardization, PCA-based dimensionality reduction, and final classification. The model achieved strong results, including 93% validation accuracy and balanced precision/recall performance.
+In this work, I used ResNet50 and InceptionV3 as pretrained CNN feature extractors, fused their representations, applied feature scaling and PCA-based dimensionality reduction, and then trained a classical ML classifier for the final predictions. The model achieved around 93% validation accuracy with balanced precision and recall, showing the power of combining transfer learning with traditional ML techniques on a diverse multi-class animal dataset.
 
-This project helped me explore how transfer learning and classical ML can work together in a powerful hybrid approach. It was a great learning experience in building efficient, scalable, and high-performing AI systems.
+You can explore the full implementation and code here:
+GitHub: https://github.com/AshcharyaR/Hybrid_model_DL_ML-Resnet50_inception
+
+Dataset: https://www.kaggle.com/datasets/iamsouravbanerjee/animal-image-dataset-90-different-animals
+
+#DeepLearning #MachineLearning #ResNet50 #InceptionV3 #TransferLearning #HybridModel #ComputerVision #AI #DataScience #Python #CNN #Kaggle
